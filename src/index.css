@@ -1,0 +1,16 @@
+    /* <div className="product-image">
+      <img src="https://t3.ftcdn.net/jpg/06/11/67/78/360_F_611677850_HguXRoZYQWu7ekpl1MWxMTiSY4kKTmPT.jpg" alt="Product"/>
+    </div>
+
+    
+    <div className="product-info">
+      <h1>Wireless Headphones</h1>
+      <p className="price">$129.99</p>
+      <p className="desc">
+        Experience high-quality sound with these wireless headphones.
+        Featuring noise cancellation and long battery life.
+      </p>
+      <button onClick={()=>dispatch(addItem(1))} className='btn'>Add to Cart</button>
+      <button onClick={()=>dispatch(removeItem(1))} className='btn remove-button'>Remove from Cart</button>
+
+    </div> */
